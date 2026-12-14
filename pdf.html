@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Before the Baby, After the Baby, Still Me.</title>
+<style>
+  :root{
+    --ink:#2a2320;
+    --ink-soft:#6b5f58;
+    --cream:#faf6f1;
+    --line:#e2d8cd;
+    --accent:#8c2f1d;
+    --accent-dark:#75271a;
+    --card:#fffdfa;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;background:var(--cream);color:var(--ink);
+    font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    font-size:16px;line-height:1.68;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:700px;margin:0 auto;padding:0 20px 70px}
+
+  .promo{
+    background:var(--accent);color:#fff;text-align:center;
+    font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;
+    padding:11px 14px;font-weight:600;
+  }
+
+  h1{font-size:clamp(32px,7vw,46px);line-height:1.02;letter-spacing:-.025em;font-weight:700;margin:30px 0 16px}
+  h2{font-size:clamp(20px,4.5vw,25px);line-height:1.22;letter-spacing:-.015em;font-weight:600;margin:46px 0 14px}
+  h3{font-size:14px;font-weight:600;margin:0 0 5px}
+  p{font-size:15px;line-height:1.68;margin:0 0 15px}
+  .kicker{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft);margin:26px 0 12px;font-weight:500}
+  .lead{font-size:16.5px;line-height:1.55;color:var(--ink-soft);margin:0 0 30px}
+
+  img{display:block;width:100%;height:auto;border-radius:9px;background:#eee5da;object-fit:cover}
+  .img-wide{aspect-ratio:16/9;margin:26px 0}
+  .img-portrait{aspect-ratio:4/3;margin:26px 0}
+  .img-cover{aspect-ratio:2/3;max-width:300px;margin:26px auto}
+
+  .beat{
+    font-size:16.5px;line-height:1.6;border-left:3px solid var(--accent);
+    padding-left:17px;margin:26px 0;font-weight:400;
+  }
+
+  .three{text-align:center;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-soft);margin:36px 0 6px}
+
+  ol.steps{list-style:none;counter-reset:s;padding:0;margin:0}
+  ol.steps li{counter-increment:s;display:flex;gap:15px;padding:17px 0;border-bottom:1px solid var(--line)}
+  ol.steps li:last-child{border-bottom:0}
+  ol.steps li::before{
+    content:counter(s);flex:0 0 30px;height:30px;border-radius:50%;
+    background:var(--accent);color:#fff;font-size:12.5px;font-weight:600;
+    display:flex;align-items:center;justify-content:center;margin-top:1px;
+  }
+  ol.steps p{font-size:14px;line-height:1.6;margin:0;color:var(--ink-soft)}
+
+  .bonus{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .bonus div{border:1px solid var(--line);border-radius:9px;padding:17px;background:var(--card)}
+  .bonus h3{font-size:13.5px}
+  .bonus p{font-size:13px;line-height:1.55;margin:0;color:var(--ink-soft)}
+
+  ul.learn{padding-left:20px;margin:0}
+  ul.learn li{font-size:15px;line-height:1.62;margin-bottom:12px}
+
+  .price-box{
+    border:1.5px solid var(--line);border-radius:13px;padding:28px;
+    margin:26px 0;text-align:center;background:var(--card);
+  }
+  .price-box .old{font-size:15px;color:var(--ink-soft);text-decoration:line-through}
+  .price-box .now{font-size:46px;font-weight:700;letter-spacing:-.03em;line-height:1.1;margin:4px 0 8px}
+  .price-box .save{font-size:12px;color:var(--ink-soft);margin-bottom:20px}
+
+  .cta{
+    display:block;width:100%;background:var(--accent);color:#fff;border:0;
+    border-radius:9px;padding:17px;font-size:15.5px;font-weight:600;
+    text-align:center;text-decoration:none;
+  }
+  .cta:hover{background:var(--accent-dark)}
+  .fine{font-size:11.5px;color:var(--ink-soft);text-align:center;margin:11px 0 0}
+
+  .close{border-top:1px solid var(--line);padding-top:24px;margin-top:36px}
+
+  @media (max-width:560px){
+    .bonus{grid-template-columns:1fr}
+    .wrap{padding:0 18px 56px}
+  }
+</style>
+</head>
+<body>
+
+<div class="promo">Christmas offer · save ₦2,600 until 25 December</div>
+
+<div class="wrap">
+
+  <p class="kicker">Pregnancy, birth and the first forty days</p>
+  <h1>Before the Baby, After the Baby, Still Me.</h1>
+  <p class="lead">Your Week-by-Week Guide to Pregnancy, Birth and Recovery</p>
+
+  <img class="img-wide" src="" alt="Mother sitting on the edge of the bed at 3 a.m., hand on her lower back">
+
+  <h2>Does it feel like your body stopped being yours?</h2>
+
+  <p>When did you last stand up without thinking about it? Without the small brace before a sneeze, the quick calculation before you laughed too hard, the sideways glance to check nobody was behind you?</p>
+  <p>Not managing it. Not working around it. Just standing up.</p>
+  <p>Maybe it started in pregnancy, when the weight settled low and everything went loose and heavy. Maybe it got worse afterwards. Either way, the body you used to trust now needs a plan before every ordinary thing, and the gap between the woman in your head and the one in the mirror has quietly widened.</p>
+  <p>So you did what everyone does. Squeezed through four days of Kegels and quit. Bought the belt and wore it twice. Asked in a group chat and got forty answers, all different. Started dressing in the dark. Stopped jumping on the trampoline with your daughter.</p>
+
+  <img class="img-wide" src="" alt="Couple on the sofa, one mid-sentence, the other looking away">
+
+  <p class="beat">Here is the part nobody tells you: <strong>none of it means your body is finished.</strong> It means you were handed half a plan.</p>
+
+  <h2>Meet Dr Blessing Faith</h2>
+
+  <p>As a practising gynaecologist, she has spent her career sitting across from women quietly grieving their bodies — after childbirth, after hormonal shifts, after simply getting older. Every option offered to them was surgery, an expensive treatment, or nothing at all.</p>
+  <p>She watched women spend years and real money on unmeasured mixtures with no dosage and no sequence, then blame themselves when nothing changed. So she built the third option: a structured, natural method a woman can run at home, on her own schedule, with a doctor's reasoning behind every step.</p>
+  <p>Your body is not working against you. It is waiting for the right instructions.</p>
+
+  <img class="img-portrait" src="" alt="Dr Blessing Faith teaching a room of mothers">
+
+  <h2>The demand for real postnatal body care is skyrocketing.</h2>
+
+  <p>I understand that you may have doubts or questions about a book like this. That is why I want to be plain with you: every page comes out of clinical practice, and the steps inside are the same ones women are walked through in a treatment room, written down so you can follow them alone.</p>
+
+  <img class="img-cover" src="" alt="Book cover">
+
+  <p class="three">The third option</p>
+
+  <h2>The natural part to getting your body back</h2>
+
+  <h2>What's inside — six parts</h2>
+  <p>Each part builds on the one before it. You are not handed a list and left to guess the order.</p>
+
+  <ol class="steps">
+    <li><div>
+      <h3>Getting your mind ready</h3>
+      <p>Letting go of old birth baggage, the fear-clearing exercise for you and your partner, and the daily habits that keep you steady. A braced, panicked body does not push well.</p>
+    </div></li>
+    <li><div>
+      <h3>Getting your body ready</h3>
+      <p>The ACOG red flags, Borg's Scale, the Talk Test, and exactly how hard is hard enough — in pregnancy and after birth.</p>
+    </div></li>
+    <li><div>
+      <h3>The pelvic floor, both ways</h3>
+      <p>Kegels and Reverse Kegels, with the pictures that make the right muscles click. Tightening is only half of it, which is why four days of squeezing changed nothing.</p>
+    </div></li>
+    <li><div>
+      <h3>Upper body, core and pelvis</h3>
+      <p>The 3-D breath, the deep core work, and the moves that ease low-rib pain and undo the shoulders you have been rounding over the sink and the cot.</p>
+    </div></li>
+    <li><div>
+      <h3>The first forty days</h3>
+      <p>7 in bed, 7 on the bed, 7 near the bed. Perineal care, C-section recovery, binders done properly, and the feeding decision without the guilt.</p>
+    </div></li>
+    <li><div>
+      <h3>Birth smarter, heal faster</h3>
+      <p>Pushing positions, the Birthing Breath, bladder tricks, and the self-check list that tells you when to stop guessing and see a therapist.</p>
+    </div></li>
+  </ol>
+
+  <h2>What you'll get when you start today</h2>
+
+  <div class="bonus">
+    <div>
+      <h3>The first forty days checklist</h3>
+      <p>A one-page printable, so week one does not depend on remembering any of this through the fog.</p>
+    </div>
+    <div>
+      <h3>The Birthing Breath audio</h3>
+      <p>A follow-along track for your last weeks and the delivery room, so the pattern is already in your body.</p>
+    </div>
+  </div>
+
+  <h2>What you'll learn</h2>
+
+  <ul class="learn">
+    <li>Step-by-step instructions for Kegels and Reverse Kegels, with the cues that make the right muscles fire instead of the wrong ones.</li>
+    <li>A paced routine that climbs from 2 out of 10 to real strength without wrecking a body that is still healing.</li>
+    <li>Simple food, water and toilet habits that take the strain off a pelvic floor already carrying enough.</li>
+    <li>The birthing and pushing habits that lower your tear risk, explained in words you will actually remember at 3 a.m.</li>
+    <li>How to read your own warning signs, so you know when to push on and when to call a therapist.</li>
+  </ul>
+
+  <h2>Get started today</h2>
+
+  <div class="price-box">
+    <div class="old">₦11,000</div>
+    <div class="now">₦8,400</div>
+    <div class="save">Christmas price — ₦2,600 off, until 25 December</div>
+    <a class="cta" href="https://www.nestuge.com/">Get Your Copy Now</a>
+    <p class="fine">Secure checkout · Card, transfer and USSD</p>
+  </div>
+
+  <p class="close">It is time to stop managing your body and start trusting it again — through birth, and after it. You are still you, under all of it. The journey starts here, and I would be honoured to walk it beside you.</p>
+
+  <a class="cta" href="https://www.nestuge.com/">Get Your Copy Now</a>
+  <p class="fine">Instant download · Yours to keep</p>
+
+</div>
+</body>
+</html>
